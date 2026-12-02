@@ -61,6 +61,14 @@ Our starter app can be deployed to Heroku with the click of a button:
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/ButterCMS/laravel-starter-buttercms/&env[LARAVEL_APP_BUTTER_CMS_API_KEY]=check%20https://buttercms.com/settings)
 
+### Vercel
+
+The live demo runs on Vercel, built from the `Dockerfile` and `vercel.json` in this repository. It needs these environment variables:
+
+- `LARAVEL_APP_BUTTER_CMS_API_KEY`: your ButterCMS API token
+- `APP_KEY`: a Laravel app key, e.g. the output of `php artisan key:generate --show`
+- `LARAVEL_APP_BUTTER_CMS_PREVIEW`: optional, `false` hides draft content
+
 ## 5. Previewing Draft Changes
 By default, your starter project is set up to allow previewing of draft changes saved in your ButterCMS.com account. To disable this functionality, set the following value in your .env file: LARAVEL_APP_BUTTER_CMS_PREVIEW=false
 
